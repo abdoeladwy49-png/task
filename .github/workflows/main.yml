@@ -1,7 +1,7 @@
 
 name: My First GitHub Action
 
-'on':
+on:
   push:
     branches:
       - master
@@ -14,14 +14,11 @@ jobs:
       - name: Printing path
         run: pwd
 
-      - name: "printing files before"
+      - name: Printing files before
         run: ls
 
-      -users : action/checkout@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-
-      - name: "printing files after"
+      - name: Printing files after
         run: ls
-
-
-
