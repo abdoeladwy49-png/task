@@ -14,6 +14,14 @@ jobs:
       - name: Printing path
         run: pwd
 
-      - name: printing list
+      - name: "printing files before"
         run: ls
+
+      -users : action/checkout@v3
+
+
+      - name: "printing files after"
+        run: ls
+
+
 
