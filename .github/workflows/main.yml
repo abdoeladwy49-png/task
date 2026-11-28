@@ -11,14 +11,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Printing path
-        run: pwd
-
-      - name: Printing files before
-        run: ls
-
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Printing files after
-        run: ls
+      - name: "docker login "
+        run: docker login --username  ${{DOCKER_USERNAME}} --password ${{DOCKER_TOCKEN}}
