@@ -16,3 +16,10 @@ jobs:
 
       - name: Docker Login
         run: docker login -u ${{ secrets.DOCKER_USERNAME }} --password ${{ secrets.DOCKER_TOCKEN }}
+
+    -name: building image
+      run: docker build -t -u ${{ secrets.DOCKER_USERNAME }}/task .
+
+    -name: push to dockerhub 
+      run:docker push -u ${{ secrets.DOCKER_USERNAME }}/task 
+
