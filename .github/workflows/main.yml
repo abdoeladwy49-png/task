@@ -1,25 +1,7 @@
-on:
-  push:
-    branches:
-      -master
-
-
-
-jobs:
-  bulid:
-    runs-on: ubuntu-latest
-
-  steps:
-    -name: "printing path "
-      run: pwd 
-
-    -name: "printing name"
-      run: echo Abdelrahman
-
 
 name: My First GitHub Action
 
-on:
+'on':
   push:
     branches:
       - master
@@ -29,8 +11,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: "Printing path"
+      - name: Printing path
         run: pwd
 
-      - name: "Printing name"
+      - name: Printing name
         run: echo "Abdelrahman"
