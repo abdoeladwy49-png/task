@@ -14,9 +14,6 @@ jobs:
       - name: Printing path
         run: pwd
 
-      - name: Printing name
-        run: echo "Abdelrahman"
+      - name: printing list
+        run: ls
 
-        
-      -name:
-        run:ls
