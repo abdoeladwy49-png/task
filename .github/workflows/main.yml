@@ -16,3 +16,21 @@ jobs:
     -name: "printing name"
       run: echo Abdelrahman
 
+
+name: My First GitHub Action
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: "Printing path"
+        run: pwd
+
+      - name: "Printing name"
+        run: echo "Abdelrahman"
